@@ -3,6 +3,26 @@ Ruby on Rails用のアプリケーションテンプレートです。
 ruby、rails、phantomjs、mysql、dockerが利用可能な環境で動作します。
 環境構築については[こちら](環境構築)を参照してください。
 
+rails5_template.rbの実行方法
+---------
+
+```
+$ rails new hoge_app -d mysql -T --skip-bundle -m https://raw.github.com/tk-hamaguchi/rails_templates/master/rails5_template.rb
+```
+```
+    Do you want to use bootstrap? yes
+```
+```
+$ cd hoge_app
+```
+```
+$ bundle exec rake db:drop db:create db:migrate && RAILS_ENV=test rake db:migrate
+```
+```
+$ rails s
+```
+
+
 
 rails5_template.rbの処理内容
 --------
